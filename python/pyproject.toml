@@ -51,7 +51,7 @@ scripts = [
 ]
 dev = [
   "pytest>=7.0",
-  "pytest-cov>=4.1",
+  "pytest-cov>=7.1.0",
   "networkx>=3.0",
   "rank-bm25>=0.2.2",
   "pyshacl>=0.25.0",
